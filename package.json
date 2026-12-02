@@ -1,6 +1,6 @@
 {
   "name": "intellij-lsp-zed",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "private": true,
   "description": "IntelliJ IDEA LSP server extension for the Zed editor — Java & Kotlin support",
   "scripts": {
